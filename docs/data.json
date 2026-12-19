@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:19:00.999Z",
+  "generatedAt": "2026-12-19T11:20:06.303Z",
   "weeksScanned": 42,
   "totalGamesSeen": 3305,
   "openGames": [
@@ -2331,20 +2331,6 @@
       "tag": "So",
       "datum": "24.01.2027",
       "zeit": "15:00",
-      "ort": "808122",
-      "liga": "ReK",
-      "altersklasse": "M",
-      "staffel": "Regionsklasse M Süd",
-      "staffelUrl": "https://hvnb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HRWN+26%2F27&group=489729",
-      "heim": "SV Concordia Belm-Powe e.V. II",
-      "gast": "TV Georgsmarienhütte IV",
-      "ergebnis": "",
-      "schiedsrichter": ""
-    },
-    {
-      "tag": "So",
-      "datum": "24.01.2027",
-      "zeit": "15:00",
       "ort": "808129",
       "liga": "ReK",
       "altersklasse": "M",
@@ -2352,6 +2338,20 @@
       "staffelUrl": "https://hvnb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HRWN+26%2F27&group=489729",
       "heim": "VfL Bad Iburg II",
       "gast": "SG Teuto Handball II",
+      "ergebnis": "",
+      "schiedsrichter": ""
+    },
+    {
+      "tag": "So",
+      "datum": "24.01.2027",
+      "zeit": "15:00",
+      "ort": "808122",
+      "liga": "ReK",
+      "altersklasse": "M",
+      "staffel": "Regionsklasse M Süd",
+      "staffelUrl": "https://hvnb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HRWN+26%2F27&group=489729",
+      "heim": "SV Concordia Belm-Powe e.V. II",
+      "gast": "TV Georgsmarienhütte IV",
       "ergebnis": "",
       "schiedsrichter": ""
     },
