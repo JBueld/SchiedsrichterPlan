@@ -556,5 +556,11 @@
     "address": "Westmarkstr. 3, 26676 Barßel",
     "lat": 53.1664771,
     "lon": 7.7384016
+  },
+  "809150": {
+    "name": "Meppen-Altstadt - Nagelshof II",
+    "address": "Nagelshof, 49716 Meppen (OT Altstadt)",
+    "lat": 52.6876294,
+    "lon": 7.2843801
   }
 }
